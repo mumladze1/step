@@ -1,0 +1,10 @@
+{
+  "/shop-api": {
+    "target": "https://shopapi.stepacademy.ge",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/shop-api": "" },
+    "headers": { "x-api-key": "1b1ff235-4899-497a-a347-0c63aa2e6f90" },
+    "logLevel": "debug"
+  }
+}
